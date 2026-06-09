@@ -1,0 +1,22 @@
+{
+  "name": "book-similarity-app",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Find books similar to ones you pick, powered by Open Library search + Big Book API similarity.",
+  "scripts": {
+    "dev": "pnpm --parallel -r dev",
+    "dev:api": "pnpm --filter @book-similarity-app/api dev",
+    "dev:web": "pnpm --filter @book-similarity-app/web dev",
+    "build": "pnpm -r build",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "prepare": "husky || true"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "husky": "^9.1.7",
+    "prettier": "^3.4.2"
+  }
+}
